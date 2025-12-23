@@ -131,4 +131,3 @@ Este proyecto está bajo la licencia MIT. Consulta el archivo [LICENSE](LICENSE)
 
 ---
 
-**Desarrollado por [David-DAM](https://github.com/David-DAM).**
